@@ -6,43 +6,44 @@ export const projects = [
   },
   {
     title: "Utility for Randomforest predicting resistance",
-    url: "https://moru.shinyapps.io/ahc-ml-amr-cost/",
+    url: "https://maemod-moru-ahc-ml-amr-cost.share.connect.posit.cloud",
   },
   {
     title: "HEV vaccination policy evaluation tool",
-    url: "https://moru.shinyapps.io/HEVmodel/",
+    url: "https://maemod-moru-HEVmodel.share.connect.posit.cloud",
   },
   {
     title: "Economic Cost of AMR",
-    url: "https://moru.shinyapps.io/amrcost/",
+    url: "https://maemod-moru-amrcost.share.connect.posit.cloud",
   },
   {
     title: "METCAP: Malaria Elimination Transmission and Costing in the Asia-Pacific",
-    url: "https://moru.shinyapps.io/METCAP/",
+    url: "https://maemod-moru-METCAP.share.connect.posit.cloud",
   },
   {
     title: "SEGmented Regression for Interrupted Time Series (SEGRITS)",
-    url: "https://moru.shinyapps.io/SERIES/",
+    url: "https://maemod-moru-SERIES.share.connect.posit.cloud",
   },
   {
     title: "a web based mathematical modelling tool or *app* to support _Plasmodium  falciparum_ malaria elimination strategy design",
-    url: "https://moru.shinyapps.io/MDA_eff/",
+    url: "https://maemod-moru-MDA-eff.share.connect.posit.cloud",
   },
   {
     title: "MARC Malaria Data Repository",
-    url: "https://moru.shinyapps.io/myanmar_data_repository/",
+    url: "https://maemod-moru-myanmar-data-repository.share.connect.posit.cloud",
   },
   {
     title: "Cambodia Malaria Outbreak Detection Tool",
-    url: "https://moru.shinyapps.io/CambodiaODT/",
+    url: "https://maemod-moru-CambodiaODT.share.connect.posit.cloud",
   },
   {
     title: "Modelling optimal strategies to screen and treat chronic Hepatitis C Virus infections",
-    url: "https://moru.shinyapps.io/webHepC/",
+    url: "https://maemod-moru-webHepC.share.connect.posit.cloud",
   },
   {
     title: "Applying taxonomic Boundaries for species Identification",
-    url: "https://github.com/slphyx/ABI",
+    url: "https://maemod-moru-abiapp.share.connect.posit.cloud",
+    code: "https://github.com/slphyx/ABIApp",
   },
   {
     title: "Malaria Elimination on the web",
@@ -58,6 +59,6 @@ export const projects = [
   },
   {
     title: "LOMWRU AMR Dashboard",
-    url: "https://moru.shinyapps.io/laoamr/",
+    url: "https://maemod-moru-laoamr.share.connect.posit.cloud",
   },
 ];
