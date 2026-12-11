@@ -1,5 +1,9 @@
 export const projects = [
   {
+    title: "Plasmosight",
+    url: "https://maemod-moru-plasmosight.share.connect.posit.cloud"
+  },
+  {
     title: "Identify artemisinin resistance",
     url: "https://malaria.shinyapps.io/id_artemisinin_resistance/",
     code: "https://github.com/MAEMOD-MORU/mixmodelpaperfinal",
